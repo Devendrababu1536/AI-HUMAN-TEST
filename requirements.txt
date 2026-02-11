@@ -1,0 +1,17 @@
+numpy==1.26.4
+scipy
+scikit-learn
+joblib
+torchcodec
+torch
+torchaudio
+
+transformers
+openai-whisper
+
+fastapi
+uvicorn
+python-multipart
+
+librosa
+soundfile
